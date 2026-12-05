@@ -1,7 +1,7 @@
 {
   "format": "prompt-director-curated-metrics",
   "version": 1,
-  "updatedAt": "2026-12-04T04:32:14.992Z",
+  "updatedAt": "2026-12-05T12:14:29.248Z",
   "downloads": {
     "featured:vol-1": 63,
     "featured:jimeng": 67,
@@ -19,7 +19,7 @@
     "cases-4529f91713cffcfe4dc1": 22,
     "cases-f05a7604a4a889ede786": 18,
     "cases-ed99fb86238d9dca13c0": 22,
-    "cases-5b8deb5b7d94e3bcdefb": 76,
+    "cases-5b8deb5b7d94e3bcdefb": 77,
     "cases-a7126fd0ce35aaf96153": 33,
     "cases-3067eed17c7b7ca7d1b3": 17,
     "cases-ad27222f0bfd93989f6e": 24,
@@ -43,7 +43,7 @@
     "cases-0651f642797edd4693a7": 23,
     "cases-188037bfd925a5121795": 15,
     "cases-439ddc0a3f2ea802932f": 17,
-    "cases-c841d8e0b8020dda28c3": 32,
+    "cases-c841d8e0b8020dda28c3": 33,
     "cases-8987f96b85f0ac8fe26f": 14,
     "cases-15e09c79753fcb0bea4c": 13,
     "cases-839cf1bfbcbae095777b": 20,
