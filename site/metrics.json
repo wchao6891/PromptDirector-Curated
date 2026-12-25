@@ -1,7 +1,7 @@
 {
   "format": "prompt-director-curated-metrics",
   "version": 1,
-  "updatedAt": "2026-12-24T10:40:26.584Z",
+  "updatedAt": "2026-12-25T10:48:12.127Z",
   "downloads": {
     "featured:vol-1": 65,
     "featured:jimeng": 68,
@@ -23,7 +23,7 @@
     "cases-a7126fd0ce35aaf96153": 34,
     "cases-3067eed17c7b7ca7d1b3": 18,
     "cases-ad27222f0bfd93989f6e": 25,
-    "melies:camera-movement": 30,
+    "melies:camera-movement": 31,
     "melies:camera-angles": 18,
     "melies:framing-and-shot-size": 17,
     "melies:lighting": 18,
@@ -36,17 +36,17 @@
     "melies:atmosphere-and-weather": 15,
     "melies:genre-looks": 17,
     "melies:viral-looks": 15,
-    "cases-0152f32b423764db6414": 42,
-    "cases-21c770663b9db475989f": 13,
+    "cases-0152f32b423764db6414": 43,
+    "cases-21c770663b9db475989f": 14,
     "cases-c92476a8b91dad853e46": 18,
     "cases-a11838df4ddcdd6931e4": 18,
     "cases-0651f642797edd4693a7": 24,
-    "cases-188037bfd925a5121795": 16,
+    "cases-188037bfd925a5121795": 18,
     "cases-439ddc0a3f2ea802932f": 18,
     "cases-c841d8e0b8020dda28c3": 34,
     "cases-8987f96b85f0ac8fe26f": 15,
     "cases-15e09c79753fcb0bea4c": 14,
     "cases-839cf1bfbcbae095777b": 21,
-    "cases-d8fbcd1a05ba01c7f2c8": 26
+    "cases-d8fbcd1a05ba01c7f2c8": 27
   }
 }
